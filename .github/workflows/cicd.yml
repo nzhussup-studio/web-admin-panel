@@ -145,4 +145,6 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            kubectl rollout restart deployment/web-admin-panel
+            set -eu
+            kubectl -n prd rollout restart deployment/prd-web-admin-panel
+            kubectl -n prd rollout status deployment/prd-web-admin-panel --timeout=180s
