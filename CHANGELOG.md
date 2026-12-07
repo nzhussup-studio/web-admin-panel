@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.2.0](https://github.com/nzhussup/admin-panel-personal-website/compare/v4.1.0...v4.2.0) (2026-12-07)
+
+
+### Features
+
+* allow heic to be previewed as jpg ([c7ec43e](https://github.com/nzhussup/admin-panel-personal-website/commit/c7ec43eeb0c891de4b1186b3b12e551ffb09c1e7))
+* update ci to match new namespace ([b43010f](https://github.com/nzhussup/admin-panel-personal-website/commit/b43010fbea7042e88a7a8cb8a864d3ed94cc9395))
+* update logo ([9ac5bee](https://github.com/nzhussup/admin-panel-personal-website/commit/9ac5beef81007c1e5a69169ecbe9faf55137a3e6))
+
+
+### Bug Fixes
+
+* adjust polling and image fetching to the current rate limiter value ([17c9c2a](https://github.com/nzhussup/admin-panel-personal-website/commit/17c9c2afaab41c87a1dfc677f8499d1273c5ca5d))
+
 ## [4.1.0](https://github.com/nzhussup/admin-panel-personal-website/compare/v4.0.0...v4.1.0) (2026-11-10)
 
 
